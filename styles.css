@@ -1,0 +1,136 @@
+/* General styling and preps */
+
+*,
+*::after,
+*::before {
+  margin: 0;
+  box-sizing: border-box;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+  font-size: 100%;
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+@font-face {
+  font-family: "Cursed Timer ULiL";
+  src: url("fonts/CursedTimerULiL.woff2") format("woff2"),
+    url("fonts/CursedTimerULiL.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Fonts */
+
+body {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  background-color: #1b244a;
+  color: white;
+}
+
+button,
+p {
+  font-family: "Cursed Timer ULiL";
+}
+
+/* Setting container sizes */
+
+body {
+  display: flex;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.container {
+  margin: 0 auto;
+  /* background-color: green; */
+  display: flex;
+  flex-direction: column;
+  gap: 2em;
+}
+
+.container > div {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  gap: 2em;
+  position: relative;
+  /* background-color: red; */
+  /* border: 5px solid black; */
+}
+
+.p-wrapper {
+  display: flex;
+  /* border: 3px solid black; */
+  align-items: center;
+  justify-content: center;
+  background-color: #080001;
+  width: 100%;
+  border-radius: 5px;
+  bottom: 0;
+}
+
+/* Styling text */
+
+h3 {
+  font-size: 3.75rem;
+}
+
+p {
+  font-size: 8.625rem;
+  color: #f94f6d;
+  padding-top: 0.19em;
+}
+
+.btn {
+  /* border: 3px solid black; */
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  gap: 1em;
+}
+
+button {
+  font-size: 2.25rem;
+  flex: 0 0 auto;
+  padding: 0.25em;
+  background-color: #1b244a;
+  color: #9aabd8;
+  border: 2px solid #9aabd8;
+  border-radius: 5px;
+}
+
+button:active {
+  background-color: #131934;
+}
+
+/* Media queries */
+
+@media screen and (width >= 40em) {
+  .container {
+    flex-direction: row;
+    gap: 6.25em;
+  }
+
+  h3 {
+    font-size: calc(2.8rem + 2vh);
+  }
+
+  p {
+    font-size: calc(8rem + 4vh);
+    padding-top: 0.19em;
+  }
+
+  button {
+    font-size: calc(2rem + 1vh);
+    padding: 0.25em;
+  }
+}
